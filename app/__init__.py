@@ -1,0 +1,1 @@
+"""StudyCloud Assistant application package."""
